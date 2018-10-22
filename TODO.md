@@ -19,6 +19,7 @@ Other Mode?
 # Table Read
 
 * Break out google api keys
+* Optional video component (current scene: act, slugline, description, posterframe, timeline)
 
 # Scene List
 
