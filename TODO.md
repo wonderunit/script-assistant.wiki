@@ -12,9 +12,9 @@ Other Mode?
 # Script
 
 * Title image
-* images in script margins
 * Reevaluate pagination
-* Include synopsis
+* SETTINGS: watermark
+* SETTINGS: images
 
 # Table Read
 
