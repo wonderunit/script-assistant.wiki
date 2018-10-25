@@ -18,6 +18,7 @@ Other Mode?
 
 # Table Read
 
+* Make work with short scripts
 * Break out google api keys
 * Optional video component (current scene: act, slugline, description, posterframe, timeline)
 
